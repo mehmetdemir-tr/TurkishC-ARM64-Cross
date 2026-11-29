@@ -1,4 +1,4 @@
-# TurkishC
+# TurkishC (ARM64 Cross Compile Edition)
 
 TurkishC; C++, C# vb. C tabanlı programlama dillerine benzer tamamen Türkçe sözdiziminden (syntax) oluşan bir C dili varyasyonudur.
 
