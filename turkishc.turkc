@@ -220,16 +220,16 @@ basla
    eger (kullanici_cikti_belirtti == 1)
    basla
        snyazdir(komut, buyukluk(komut),
-                "/opt/aarch64--musl--stable-2026.08-1/bin/aarch64-buildroot-linux-musl-gcc -x c .gecici_kod.c %s && rm -f .gecici_kod.c /tmp/turkishc.h",
-                ev_dizini, ek_argumanlar);
+                "/opt/aarch64--musl--stable-2026.08-1/bin/aarch64-buildroot-linux-musl-gcc -x c .gecici_kod.c %s && rm -f .gecici_kod.c",
+                ek_argumanlar);
    bitir
    yoksa basla
        strcpy(cikti_adi, argumanlar[1]);
        karakter *uzanti = strrchr(cikti_adi, '.');
        eger (uzanti != BOS) *uzanti = '\0';
        snyazdir(komut, buyukluk(komut),
-                "/opt/aarch64--musl--stable-2026.08-1/bin/aarch64-buildroot-linux-musl-gcc -x c .gecici_kod.c %s -o %s && rm -f .gecici_kod.c /tmp/turkishc.h",
-                ev_dizini, ek_argumanlar, cikti_adi);
+                "/opt/aarch64--musl--stable-2026.08-1/bin/aarch64-buildroot-linux-musl-gcc -x c .gecici_kod.c %s -o %s && rm -f .gecici_kod.c",
+                ek_argumanlar, cikti_adi);
    bitir
 
    tamsayi durum = system(komut);
